@@ -7,6 +7,4 @@ Muy útil para estudiantes que quieran practicar exámenes o para profesores que
 
 El código se puede ver y editar desde la pestaña de desarrollador en Excel.
 
-<img src="https://jmrplens.com/wp-content/uploads/2018/07/Autotest-Inicio-Mac.png" width="80%"></img>
-
-<img src="https://jmrplens.com/wp-content/uploads/2018/07/Autotest-Test.png" width="80%"></img>
+<img src=".github/images/Autotest-Test.png" width="80%"></img>
